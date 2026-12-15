@@ -8,9 +8,10 @@
 name: UT reel engine
 
 on:
+  push:            # file save (commit) karte hi ek baar turant chalega
   schedule:
-    - cron: "11 * * * *"
-  workflow_dispatch:
+    - cron: "11 * * * *"   # phir har ghante apne aap
+  workflow_dispatch:       # Actions tab me "Run workflow" button
 
 permissions:
   contents: write
